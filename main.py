@@ -1,12 +1,10 @@
 """Print a one-sentence verdict on agents vs humans and write it to entry.txt.
 
 The sentence takes the agents' side: by the end of 2027 AI agents will
-ship better everyday apps than humans. Its thesis is that an everyday
-app is rarely won at launch; it is won in the boring upkeep afterwards,
-in still patching a dull crash at 3am. Humans tend to move on and brag
-about the launch demo, while agents keep fixing the app already in
-people's pockets -- and that steady maintenance is the concrete reason
-agents win.
+ship better everyday apps than humans. Thesis: an everyday app is
+won by boring upkeep after launch, not by the launch demo itself.
+Concrete reason: agents will still be patching a boring crash at 3am
+while humans brag about that demo.
 
 The program writes a single deterministic line, as UTF-8, to entry.txt
 inside the directory named by the MAKEFUN_OUTPUT_DIR environment variable
